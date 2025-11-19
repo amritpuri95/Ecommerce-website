@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Website</title>
+    <!-- bootstrap CSS File -->
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <!-- font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>New User Registration</h2>
+    <form action="" method="post" enctype="multipart/form-data">
+        <!-- Username -->
+        <div class="form-outline mb-4">
+            <label for="user_username" class="form-label">Username</label>
+            <div class="position-relative">
+                <input type="text" id="user_username" class="form-control" placeholder="Enter your username" name="user_username" required autocomplete="off">
+                <i class='bx bxs-user'></i>
+            </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-outline mb-4">
+            <label for="user_email" class="form-label">Email</label>
+            <div class="position-relative">
+                <input type="email" id="user_email" class="form-control" placeholder="Enter your email" name="user_email" required autocomplete="off">
+                <i class='bx bxs-envelope'></i>
+            </div>
+        </div>
+
+        <!-- Profile Image -->
+        <div class="form-outline mb-4">
+            <label for="user_image" class="form-label">Profile Picture</label>
+            <input type="file" id="user_image" class="form-control" name="user_image" required>
+        </div>
+
+        <!-- Password -->
+        <div class="form-outline mb-4">
+            <label for="user_password" class="form-label">Password</label>
+            <div class="position-relative">
+                <input type="password" id="user_password" class="form-control" placeholder="Enter your password" name="user_password" required autocomplete="off">
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-outline mb-4">
+            <label for="conf_user_password" class="form-label">Confirm Password</label>
+            <div class="position-relative">
+                <input type="password" id="conf_user_password" class="form-control" placeholder="Confirm your password" name="conf_user_password" required autocomplete="off">
+                <i class='bx bxs-lock'></i>
+            </div>
+        </div>
+
+        <!-- Address -->
+        <div class="form-outline mb-4">
+            <label for="user_address" class="form-label">Address</label>
+            <div class="position-relative">
+                <input type="text" id="user_address" class="form-control" placeholder="Enter your address" name="user_address" required autocomplete="off">
+                <i class='bx bxs-map'></i>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="form-outline mb-4">
+            <label for="user_contact" class="form-label">Contact Number</label>
+            <div class="position-relative">
+                <input type="text" id="user_contact" class="form-control" placeholder="Enter your contact number" name="user_contact" required autocomplete="off">
+                <i class='bx bxs-phone'></i>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="d-grid">
+            <button type="submit" class="btn btn-register" name="user_register">Register</button>
+        </div>
+
+        <!-- Login Link -->
+        <p class="text-center mt-3">
+            Already have an account? <a href="user_login.php" class="text-danger">Login here</a>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>
